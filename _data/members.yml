@@ -2,13 +2,11 @@
 - name: Shourya Tank
   role: President
   grade: 11
-  bio: A charming leader who seeks to engage all members in participation. He takes into consideration all opinions and ideas, trying his
-  best to make them work, so that the robot shows a bit of each team member's insight.
+  bio: A charming leader who seeks to engage all members in participation. He takes into consideration all opinions and ideas, trying his best to make them work, so that the robot shows a bit of each team member's insight.
 - name: Kyoichiro Nonaka
   role: Vice President
   grade: 11
-  bio: A well rounded vice president who is able to instruct the team in the absence of the president. He can easily assume the role of
-  a supervisor in any sector.
+  bio: A well rounded vice president who is able to instruct the team in the absence of the president. He can easily assume the role of a supervisor in any sector.
 - name: Nitin Javalkar
   role: Head of Engineering
   grade: 11
@@ -16,5 +14,4 @@
 - name: Ivan Zimmerman
   role: Programmer
   grade: 10
-  bio: The one that bridges the gap between the constructing of the robot and functioning of the robot. Ivan has expertise in the coding
-  sector as well as some know-how in the engineering side of things.
+  bio: The one that bridges the gap between the constructing of the robot and functioning of the robot. Ivan has expertise in the coding sector as well as some know-how in the engineering side of things.
